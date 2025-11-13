@@ -1,0 +1,5 @@
+{
+  "name": "Copy of NoSQL Database Advisor",
+  "description": "An intelligent advisor that helps you choose the perfect NoSQL database for your project by analyzing your requirements using the Gemini API.",
+  "requestFramePermissions": []
+}
